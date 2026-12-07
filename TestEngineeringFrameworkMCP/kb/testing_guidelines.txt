@@ -1,0 +1,8 @@
+Always include:
+
+Positive Test Cases
+Negative Test Cases
+Boundary Conditions
+Error Handling
+Security Validation
+Performance Scenarios

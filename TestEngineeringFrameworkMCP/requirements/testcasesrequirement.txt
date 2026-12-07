@@ -1,0 +1,6 @@
+"If the data channels is available, the IVS shall send the aCall message 1 by https using url ACALL_MESSAGE_URL. The IVS shall wait the https acknowledge during max ACALL_MESSAGE_TRANSMISSION_TIME. Up to ACALL_MESSAGE_ATTEMPT retries shall be performed in case of failure.
+
+"If the aCall message 1 or aCall message 2 can not be sent by HTTPS, the IVS shall send the content of aCall message 1  or 2 by SMS ( using ACALL_SMS_NUMBER) only once. If a message can not be sent by htttps and a SMS is used instead, the following messages (call message 2 or stop message) shall also be sent vias SMS.
+
+"If the data channels is available, the IVS shall send the aCall message 2 by https. The IVS shall wait the https acknowledge during max CALL_MESSAGE_TRANSMISSION_TIME. No retry shall be performed.
+
